@@ -1,0 +1,26 @@
+<?php
+
+namespace App\Providers;
+
+use Illuminate\Support\ServiceProvider;
+use Illuminate\Pagination\Paginator; // TAMBAHKAN BARIS INI
+
+class AppServiceProvider extends ServiceProvider
+{
+    /**
+     * Register any application services.
+     */
+    public function register(): void
+    {
+        //
+    }
+
+    /**
+     * Bootstrap any application services.
+     */
+    public function boot(): void
+    {
+        // TAMBAHKAN BARIS INI AGAR PAGINATION MUNCUL DENGAN GAYA BOOTSTRAP
+        Paginator::useBootstrapFive(); 
+    }
+}
